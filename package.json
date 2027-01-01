@@ -1,0 +1,11 @@
+{
+  "name": "webchess",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nick's Gambit — a peer-to-peer chess game that runs entirely in the browser",
+  "homepage": "https://nickshulhin.com/chess.html",
+  "license": "MIT",
+  "scripts": {
+    "start": "python3 -m http.server 8080"
+  }
+}
